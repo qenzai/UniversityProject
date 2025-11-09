@@ -1,0 +1,61 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Lab4Main",
+            "request": "launch",
+            "mainClass": "com.university.lab4.Lab4Main",
+            "projectName": "UniversityProject_50d0b68a"
+        },
+        {
+            "type": "java",
+            "name": "Lab3Main",
+            "request": "launch",
+            "mainClass": "com.university.lab3.Lab3Main",
+            "projectName": "UniversityProject_50d0b68a"
+        },
+        {
+            "type": "java",
+            "name": "Lab2Main",
+            "request": "launch",
+            "mainClass": "com.university.lab2.Lab2Main",
+            "projectName": "UniversityProject_50d0b68a"
+        },
+        {
+            "type": "java",
+            "name": "Lab1Main",
+            "request": "launch",
+            "mainClass": "com.university.lab1.Lab1Main",
+            "projectName": "UniversityProject_50d0b68a"
+        },
+        {
+            "type": "java",
+            "name": "Lab1Main",
+            "request": "launch",
+            "mainClass": "com.university.lab1.Lab1Main",
+            "projectName": "UniversityProject"
+        },
+        {
+            "type": "java",
+            "name": "Lab2Main",
+            "request": "launch",
+            "mainClass": "com.university.lab2.Lab2Main",
+            "projectName": "UniversityProject"
+        },
+        {
+            "type": "java",
+            "name": "Lab3Main",
+            "request": "launch",
+            "mainClass": "com.university.lab3.Lab3Main",
+            "projectName": "UniversityProject"
+        },
+        {
+            "type": "java",
+            "name": "Lab4Main",
+            "request": "launch",
+            "mainClass": "com.university.lab4.Lab4Main",
+            "projectName": "UniversityProject"
+        }
+    ]
+}
